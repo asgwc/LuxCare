@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Copy of LuxCare: Premium Clinic & Delivery",
+  "description": "An integrated app for luxury item and special material clothing cleaning services. It connects customers with professional cleaning centers and offers convenient, location-based pickup and delivery services.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
